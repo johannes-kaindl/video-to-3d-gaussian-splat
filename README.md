@@ -1,3 +1,11 @@
+> # ⚠️ This repository has moved
+>
+> `video-to-3d-gaussian-splat` is now part of the **[autosplat](https://codeberg.org/jkaindl/autosplat)** monorepo,
+> under `pipeline/`. This repository is **archived** (read-only) — development continues at
+> <https://codeberg.org/jkaindl/autosplat>.
+
+---
+
 # video-to-3d-gaussian-splat
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
