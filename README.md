@@ -1,19 +1,19 @@
 > # ⚠️ This repository has moved
 >
-> `video-to-3d-gaussian-splat` is now part of the **[autosplat](https://codeberg.org/jkaindl/autosplat)** monorepo,
+> `video-to-3d-gaussian-splat` is now part of the **[autosplat](https://git.jkaindl.de/jkaindl/autosplat)** monorepo,
 > under `pipeline/`. This repository is **archived** (read-only) — development continues at
-> <https://codeberg.org/jkaindl/autosplat>.
+> <https://git.jkaindl.de/jkaindl/autosplat>.
 
 ---
 
 # video-to-3d-gaussian-splat
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
-[![Codeberg Release](https://img.shields.io/badge/codeberg-v1.11.0-green)](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/releases)
-[![Status: Active](https://img.shields.io/badge/status-active-brightgreen)](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat)
+[![Release](https://img.shields.io/badge/release-v1.11.0-green)](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/releases)
+[![Status: Active](https://img.shields.io/badge/status-active-brightgreen)](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat)
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Platform: macOS](https://img.shields.io/badge/platform-macOS%2015%2B%20%C2%B7%20Apple%20Silicon-lightgrey)](https://www.apple.com/macos/)
-[![Tests](https://img.shields.io/badge/tests-426%20passing-brightgreen)](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/tests)
+[![Tests](https://img.shields.io/badge/tests-426%20passing-brightgreen)](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/tests)
 
 Automated end-to-end pipeline: video → trained 3D Gaussian Splat, running locally on Apple Silicon.
 
@@ -73,17 +73,17 @@ The pipeline is **resumable** (sleep / crash / Ctrl-C → `autosplat resume <cap
 
 ## View your splats in the browser
 
-The companion project **[autosplat-viewer](https://codeberg.org/jkaindl/autosplat-viewer)**
+The companion project **[autosplat-viewer](https://git.jkaindl.de/jkaindl/autosplat-viewer)**
 is a static PWA that renders Gaussian Splats right in the browser — drop
 in a `.ply`, orbit around it, install it as an app. No setup required.
 
-**▶ Try it live: <https://jkaindl.codeberg.page/autosplat-viewer/>**
+**▶ Try it live: <https://pages.jkaindl.de/autosplat/>**
 
 ---
 
 ## Release status
 
-For full per-release notes see [`CHANGELOG.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CHANGELOG.md).
+For full per-release notes see [`CHANGELOG.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CHANGELOG.md).
 
 | Version  | Date       | Headline                                                                                  |
 | -------- | ---------- | ----------------------------------------------------------------------------------------- |
@@ -132,7 +132,7 @@ For full per-release notes see [`CHANGELOG.md`](https://codeberg.org/jkaindl/vid
 
 ### Option A — the app (DMG)
 
-Grab `AutoSplat.dmg` from the [latest release](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/releases), open it, and drag **AutoSplat** to Applications. The app opens as a normal window; on first run it installs the external tools (ffmpeg, COLMAP, Brush) via Homebrew in a Terminal window.
+Grab `AutoSplat.dmg` from the [latest release](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/releases), open it, and drag **AutoSplat** to Applications. The app opens as a normal window; on first run it installs the external tools (ffmpeg, COLMAP, Brush) via Homebrew in a Terminal window.
 
 The app is **Developer ID-signed and Apple-notarized**, so it opens with no Gatekeeper warning — just drag it to Applications and launch.
 
@@ -170,8 +170,8 @@ uv run autosplat webui --port 8080
 # then open http://127.0.0.1:8080
 ```
 
-See [`docs/WORKFLOWS.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/WORKFLOWS.md) for the per-task user guide
-and [`docs/CAPTURE-GUIDE.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CAPTURE-GUIDE.md) **before you shoot a video** — most pipeline failures are capture-side, not code-side.
+See [`docs/WORKFLOWS.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/WORKFLOWS.md) for the per-task user guide
+and [`docs/CAPTURE-GUIDE.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CAPTURE-GUIDE.md) **before you shoot a video** — most pipeline failures are capture-side, not code-side.
 
 ---
 
@@ -240,7 +240,7 @@ Opens a FastAPI + HTMX interface at `http://127.0.0.1:8080`. Features:
   </tr>
 </table>
 
-Persistent history (`runs.jsonl` append-log) survives WebUI restart. Stale-job liveness reconciliation flips dead worker threads to `failed` instead of phantom `running`. Responsive: 3 breakpoints (Desktop ≥1024 / Tablet ≤1023 / Mobile ≤767), off-canvas sidebar on mobile. **Kuro Signal Protocol** design system (v1.1.0) with dark/light theme toggle (anti-flash, persisted) and HTMX polling on every surface. See [`docs/WORKFLOWS.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/WORKFLOWS.md) § "Web-UI control" for the full browser workflow.
+Persistent history (`runs.jsonl` append-log) survives WebUI restart. Stale-job liveness reconciliation flips dead worker threads to `failed` instead of phantom `running`. Responsive: 3 breakpoints (Desktop ≥1024 / Tablet ≤1023 / Mobile ≤767), off-canvas sidebar on mobile. **Kuro Signal Protocol** design system (v1.1.0) with dark/light theme toggle (anti-flash, persisted) and HTMX polling on every surface. See [`docs/WORKFLOWS.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/WORKFLOWS.md) § "Web-UI control" for the full browser workflow.
 
 ---
 
@@ -252,12 +252,12 @@ Nerfstudio's `gsplat` rasterization kernels are CUDA-only. Brush is a Rust binar
 
 ## Configuration
 
-Defaults live in [`config/default.toml`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/config/default.toml). User overrides:
+Defaults live in [`config/default.toml`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/config/default.toml). User overrides:
 
 1. `~/.config/autosplat/config.toml` (XDG-style)
 2. `--config <path>` CLI flag
 
-Every key is documented in [`docs/CONFIGURATION.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CONFIGURATION.md).
+Every key is documented in [`docs/CONFIGURATION.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CONFIGURATION.md).
 
 ---
 
@@ -304,31 +304,31 @@ auto-splat-pipeline/
 
 ## Documentation index
 
-**New here?** Start with [`GETTING-STARTED.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/GETTING-STARTED.md).
-**About to shoot a video?** Read [`CAPTURE-GUIDE.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CAPTURE-GUIDE.md) first — most pipeline failures are capture-side, not code-side.
-**Curious about the moving parts?** Read [`CONCEPTS.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CONCEPTS.md).
+**New here?** Start with [`GETTING-STARTED.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/GETTING-STARTED.md).
+**About to shoot a video?** Read [`CAPTURE-GUIDE.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CAPTURE-GUIDE.md) first — most pipeline failures are capture-side, not code-side.
+**Curious about the moving parts?** Read [`CONCEPTS.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CONCEPTS.md).
 
 ### Reference
-- [`AUTO-SPLAT PIPELINE — Spec & Implementation Plan.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/AUTO-SPLAT%20PIPELINE%20%E2%80%94%20Spec%20%26%20Implementation%20Plan.md) — authoritative spec
-- [`ARCHITECTURE.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/ARCHITECTURE.md) — module map, capture-dir layout, stage I/O
-- [`CAPTURE-GUIDE.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CAPTURE-GUIDE.md) — how to shoot a video COLMAP can actually solve (rotation/texture/lighting rules)
-- [`CONFIGURATION.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CONFIGURATION.md) — every TOML key, with example overlays in [`examples/`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/examples)
-- [`WORKFLOWS.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/WORKFLOWS.md) — user-facing recipes (one-shot, watch, status, viewer, Obsidian, smoke-test)
-- [`PLY-OUTPUT-FORMAT.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PLY-OUTPUT-FORMAT.md) — INRIA/Kerbl 3DGS PLY reference + viewer compat matrix + measured compression ratios
-- [`TROUBLESHOOTING.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/TROUBLESHOOTING.md) — failure-modes + recovery
+- [`AUTO-SPLAT PIPELINE — Spec & Implementation Plan.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/AUTO-SPLAT%20PIPELINE%20%E2%80%94%20Spec%20%26%20Implementation%20Plan.md) — authoritative spec
+- [`ARCHITECTURE.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/ARCHITECTURE.md) — module map, capture-dir layout, stage I/O
+- [`CAPTURE-GUIDE.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CAPTURE-GUIDE.md) — how to shoot a video COLMAP can actually solve (rotation/texture/lighting rules)
+- [`CONFIGURATION.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CONFIGURATION.md) — every TOML key, with example overlays in [`examples/`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/examples)
+- [`WORKFLOWS.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/WORKFLOWS.md) — user-facing recipes (one-shot, watch, status, viewer, Obsidian, smoke-test)
+- [`PLY-OUTPUT-FORMAT.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PLY-OUTPUT-FORMAT.md) — INRIA/Kerbl 3DGS PLY reference + viewer compat matrix + measured compression ratios
+- [`TROUBLESHOOTING.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/TROUBLESHOOTING.md) — failure-modes + recovery
 
 ### Phase notes (release history)
-- [`CHANGELOG.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CHANGELOG.md) — per-phase release entries (Keep-A-Changelog format)
-- [`PHASE-0-CALIBRATION.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-0-CALIBRATION.md) — first end-to-end run findings
-- [`PHASE-2-WATCHER.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-2-WATCHER.md) — daemon schema + lifecycle
-- [`PHASE-3-RETRY.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-3-RETRY.md) — quality-gate + adaptive retry
-- [`PHASE-9-PLAN.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-9-PLAN.md) — Local SuperSplat auto-open design
-- [`PHASE-9-RECON.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-9-RECON.md) — Phase-9 recon findings
-- [`PHASE-10-WEBUI.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-10-WEBUI.md) — Phase 10 WebUI plan snapshot (FastAPI + HTMX)
+- [`CHANGELOG.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CHANGELOG.md) — per-phase release entries (Keep-A-Changelog format)
+- [`PHASE-0-CALIBRATION.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-0-CALIBRATION.md) — first end-to-end run findings
+- [`PHASE-2-WATCHER.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-2-WATCHER.md) — daemon schema + lifecycle
+- [`PHASE-3-RETRY.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-3-RETRY.md) — quality-gate + adaptive retry
+- [`PHASE-9-PLAN.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-9-PLAN.md) — Local SuperSplat auto-open design
+- [`PHASE-9-RECON.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-9-RECON.md) — Phase-9 recon findings
+- [`PHASE-10-WEBUI.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/PHASE-10-WEBUI.md) — Phase 10 WebUI plan snapshot (FastAPI + HTMX)
 
 ### Tooling
-- [`tests/README.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/tests/README.md) — how to run unit + opt-in E2E tests
-- [`CONTRIBUTING.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CONTRIBUTING.md) — bug reports + PR workflow
+- [`tests/README.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/tests/README.md) — how to run unit + opt-in E2E tests
+- [`CONTRIBUTING.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CONTRIBUTING.md) — bug reports + PR workflow
 
 ---
 
@@ -359,27 +359,27 @@ All failures produce structured JSON events in `state.json` and are visible via 
 **v1.2.0+ rescue paths reduce the failure rate further:**
 - Crashed / cancelled / host-slept runs → `autosplat resume <capture>` picks up at the highest completed stage.
 - Sequential-matcher failures → adaptive retry transparently re-runs with `exhaustive` matcher (a 180° drone turn with 3/244 cameras self-rescued to a successful run).
-- Rotation-broken passes (180°/360° turns) → split the source, then `autosplat process clip_a.mp4 clip_b.mp4 …`. The `max_strasse` capture (previously unrecoverable in v1.2.0) reconstructed at **865/865 cameras** with 4 manually-split sub-clips. See [`docs/CAPTURE-GUIDE.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CAPTURE-GUIDE.md) for the shoot rules and recovery decision tree.
+- Rotation-broken passes (180°/360° turns) → split the source, then `autosplat process clip_a.mp4 clip_b.mp4 …`. The `max_strasse` capture (previously unrecoverable in v1.2.0) reconstructed at **865/865 cameras** with 4 manually-split sub-clips. See [`docs/CAPTURE-GUIDE.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/docs/CAPTURE-GUIDE.md) for the shoot rules and recovery decision tree.
 
 ---
 
 ## Contributing
 
-Issues and pull requests are welcome at [codeberg.org/jkaindl/video-to-3d-gaussian-splat](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat). For larger changes, open an issue first to discuss the approach. See [`CONTRIBUTING.md`](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CONTRIBUTING.md) for bug-report and PR conventions.
+Issues and pull requests are welcome at [git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat). For larger changes, open an issue first to discuss the approach. See [`CONTRIBUTING.md`](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CONTRIBUTING.md) for bug-report and PR conventions.
 
 ---
 
 ## Project status
 
-Actively maintained by a single maintainer ([@jkaindl](https://codeberg.org/jkaindl)). Apple-Silicon focus. Pull requests for cross-platform support are welcome but not actively pursued by the maintainer.
+Actively maintained by a single maintainer ([@jkaindl](https://git.jkaindl.de/jkaindl)). Apple-Silicon focus. Pull requests for cross-platform support are welcome but not actively pursued by the maintainer.
 
 ---
 
 ## License
 
-**Code:** GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later) — see [LICENSE](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/LICENSE).
+**Code:** GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later) — see [LICENSE](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/LICENSE).
 
-**Documentation** (README, `docs/`): Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — see [LICENSE-DOCS](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/LICENSE-DOCS).
+**Documentation** (README, `docs/`): Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — see [LICENSE-DOCS](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/LICENSE-DOCS).
 
 ### Why AGPL?
 
@@ -393,11 +393,11 @@ This is a deliberate choice against maximum adoption and for theoretical coheren
 
 AGPL is the right default for the commons, but it isn't workable for everyone — some organisations cannot comply with the Network Clause (§13) or cannot ship AGPL code in a closed product. For those cases, a **separate commercial license is available on request**.
 
-This is possible because the code is single-authored: Johannes Kaindl holds the full copyright and can therefore offer the project under AGPL **and** under commercial terms. External contributions are accepted under a lightweight [Contributor License Agreement](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CLA.md) that preserves this option — you keep your copyright; the project keeps the ability to dual-license.
+This is possible because the code is single-authored: Johannes Kaindl holds the full copyright and can therefore offer the project under AGPL **and** under commercial terms. External contributions are accepted under a lightweight [Contributor License Agreement](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CLA.md) that preserves this option — you keep your copyright; the project keeps the ability to dual-license.
 
 If you need to use `auto-splat-pipeline` under terms other than AGPL — for example a **proprietary/closed-source product or an Apple App Store build**, which are incompatible with the AGPL — or you want a commissioned 3D capture rather than the tool — get in touch: **code@jkaindl.de**.
 
-- **Commercial license:** how the open-source and commercial licenses fit together — see [LICENSING.md](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/LICENSING.md) and the [Contributor License Agreement](https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CLA.md).
+- **Commercial license:** how the open-source and commercial licenses fit together — see [LICENSING.md](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/LICENSING.md) and the [Contributor License Agreement](https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/src/branch/main/CLA.md).
 
 **Dependency licenses:** All Python dependencies (typer, pydantic, numpy, opencv-python, rich, structlog, watchdog, etc.) are MIT/BSD/Apache-2.0 — AGPL-3.0-compatible. External tool invocations (COLMAP BSD-3, FFmpeg LGPL, Brush Apache-2.0, SuperSplat MIT) are via subprocess aggregation, conforming with FSF GPL FAQ aggregation rules.
 

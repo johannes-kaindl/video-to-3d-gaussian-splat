@@ -51,10 +51,10 @@ dev = [
 autosplat = "autosplat.cli:app"
 
 [project.urls]
-Homepage = "https://codeberg.org/jkaindl/video-to-3d-gaussian-splat"
-Repository = "https://codeberg.org/jkaindl/video-to-3d-gaussian-splat"
-Documentation = "https://codeberg.org/jkaindl/video-to-3d-gaussian-splat#readme"
-Issues = "https://codeberg.org/jkaindl/video-to-3d-gaussian-splat/issues"
+Homepage = "https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat"
+Repository = "https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat"
+Documentation = "https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat#readme"
+Issues = "https://git.jkaindl.de/jkaindl/video-to-3d-gaussian-splat/issues"
 
 [build-system]
 requires = ["hatchling"]
